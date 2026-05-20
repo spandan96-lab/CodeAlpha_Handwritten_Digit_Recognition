@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Handwritten Digit Recognition</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>AI Handwritten Digit Recognition</h1>
+
+        <p class="subtitle">
+            Upload a handwritten digit image and let AI predict it.
+        </p>
+
+        <form action="/predict" method="POST" enctype="multipart/form-data">
+
+            <input type="file" name="image" required>
+
+            <br><br>
+
+            <button type="submit">Predict Digit</button>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
